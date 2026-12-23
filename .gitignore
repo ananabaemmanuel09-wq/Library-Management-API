@@ -1,0 +1,29 @@
+node_modules/
+dist/
+coverage/
+src/generated/
+
+# Ignore real environment files while allowing safe templates.
+.env*
+*.env*
+!.env.example
+!.env.test.example
+
+# Common credential files and private key material.
+credentials/
+secrets/
+credentials.*
+secrets.*
+*.credentials
+*.secret
+*.secrets
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+audit-report.json
+
+info.md
